@@ -1,0 +1,74 @@
+/* Auto-generated Creative Background CSS */
+
+/* Gradient Backgrounds */
+
+/* SUNSET Gradient */
+.bg-sunset {
+    background: linear-gradient(135deg, #FF512F, #F09E0E, #FFD700);
+}
+.bg-sunset-radial {
+    background: radial-gradient(circle, #FF512F, #F09E0E, #FFD700);
+}
+
+/* OCEAN Gradient */
+.bg-ocean {
+    background: linear-gradient(135deg, #0093E9, #80D0C9, #ADD8E6);
+}
+.bg-ocean-radial {
+    background: radial-gradient(circle, #0093E9, #80D0C9, #ADD8E6);
+}
+
+/* FOREST Gradient */
+.bg-forest {
+    background: linear-gradient(135deg, #0B6623, #2D9A50, #7FE13D);
+}
+.bg-forest-radial {
+    background: radial-gradient(circle, #0B6623, #2D9A50, #7FE13D);
+}
+
+/* GALAXY Gradient */
+.bg-galaxy {
+    background: linear-gradient(135deg, #1A0033, #660066, #9933FF);
+}
+.bg-galaxy-radial {
+    background: radial-gradient(circle, #1A0033, #660066, #9933FF);
+}
+
+/* PASTEL Gradient */
+.bg-pastel {
+    background: linear-gradient(135deg, #FFB3E6, #FFE6CC, #E6F2FF);
+}
+.bg-pastel-radial {
+    background: radial-gradient(circle, #FFB3E6, #FFE6CC, #E6F2FF);
+}
+
+
+/* Animated Background with Particle Effect */
+@keyframes float {
+    0%, 100% { transform: translateY(0px); opacity: 0.5; }
+    50% { transform: translateY(-20px); opacity: 1; }
+}
+
+.particle {
+    animation: float 6s infinite;
+}
+
+@keyframes gradient-shift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.gradient-animated {
+    background-size: 200% 200%;
+    animation: gradient-shift 8s ease infinite;
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.rotate-slow {
+    animation: rotate 20s linear infinite;
+}
